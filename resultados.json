@@ -1,0 +1,72 @@
+{
+  "sources": {
+    "arce": {
+      "file": "ocds-2025.zip",
+      "sha256": "7c0b8ed906118bf2316562702ee9627e7332acdb8853f4b5beee5abf0c302f42"
+    },
+    "rupe": {
+      "file": "rupe-noviembre-2026.csv",
+      "sha256": "323c3eb0549dcd2714781399b4483dcdaea4bfc863a8e74302c2d420175e66db"
+    }
+  },
+  "arce": {
+    "json_members": 24,
+    "releases": 144560,
+    "packages": {
+      "a": 110063,
+      "l": 34497
+    },
+    "tags": {
+      "award": 105912,
+      "awardCancellation": 3146,
+      "tender": 6282,
+      "tenderUpdate": 29064,
+      "tenderCancellation": 156
+    },
+    "monthly_package_counts": {
+      "01": 11568,
+      "02": 11301,
+      "03": 11316,
+      "04": 10324,
+      "05": 12851,
+      "06": 12323,
+      "07": 12370,
+      "08": 11174,
+      "09": 12624,
+      "10": 13106,
+      "11": 11830,
+      "12": 13773
+    },
+    "duplicate_release_ids_within_kind": 0,
+    "date_outside_2025": 341,
+    "distinct_ocids": 116934,
+    "ocids_with_tender_data": 35009,
+    "ocids_with_award_data": 110063,
+    "ocids_in_both": 28138,
+    "distinct_r_prefix_12_digit_ids": 10009,
+    "distinct_r_prefix_12_digit_ids_in_active_award_releases": 10007,
+    "candidate_matches_rupe_nov2026": 9973,
+    "candidate_not_matched_rupe_nov2026": 36,
+    "candidate_matches_current_active_status": 9790
+  },
+  "rupe": {
+    "records": 118749,
+    "statuses": {
+      "EN INGRESO": 40756,
+      "ACTIVO": 58186,
+      "BAJA DGI": 19762,
+      "BAJA VOLUNTARIA": 45
+    },
+    "uruguay_records": 117503,
+    "missing_department": 31270,
+    "department_counts_top5": {
+      "Montevideo": 45278,
+      "Sin dato": 31270,
+      "Canelones": 9427,
+      "Maldonado": 4026,
+      "Colonia": 3693
+    },
+    "rut_candidates": 107446,
+    "ambiguous_status_candidates": 0
+  }
+}
