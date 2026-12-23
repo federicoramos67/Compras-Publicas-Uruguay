@@ -1,8 +1,8 @@
-# Compras públicas y proveedores | Uruguay
+# Compras públicas y proveedores | Uruguay en datos
 
-**Financial Crime Analytics · Transparencia pública · Análisis reproducible**
+**¿Cuántos proveedores tiene el Estado y cómo se publican sus compras?**
 
-¿Qué nos dicen los datos abiertos sobre las compras del Estado y su registro de proveedores? Dos fuentes oficiales, una metodología común y tres preguntas que preceden cualquier análisis de concentración o integridad.
+Dos fuentes oficiales permiten entender qué información pública existe sobre los proveedores y las compras del Estado. El proyecto utiliza conteos, porcentajes y cruces sencillos de datos.
 
 ## 01 · Registro de proveedores
 
@@ -39,6 +39,6 @@ python generar_visuales.py
 
 [Resultados agregados y huellas SHA-256](resultados.json) · [Código de análisis](analizar.py) · [Pruebas](test_analizar.py)
 
-**Alcance inicial:** auditoría estructural y vinculación exploratoria. El siguiente estudio reconstruirá estados de adjudicación, importes comparables por moneda y concentración de proveedores. No se publican identificadores individuales, domicilios ni datos originales. Los hallazgos no atribuyen delitos ni constituyen un puntaje de riesgo personal.
+**Alcance:** análisis descriptivo de registros, publicaciones y coincidencias de datos. No mide el dinero pagado ni identifica delitos. No se publican identificadores individuales, domicilios ni datos originales.
 
-Parte de la serie [Financial Crime Analytics Uruguay](https://github.com/federicoramos67/Financial-Crime-Analytics-Uruguay) · Federico Ramos.
+Parte de la serie [Uruguay en datos](https://github.com/federicoramos67/Financial-Crime-Analytics-Uruguay) · Federico Ramos, administrativo y analista de datos junior. Análisis con Python y apoyo de IA.

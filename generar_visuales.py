@@ -15,7 +15,7 @@ def pct(v,n):
     return (f'{value:.2f}%' if 0<value<0.1 else f'{value:.1f}%').replace('.',',')
 def base(title,sub):
     im=Image.new('RGB',(1400,800),BG);d=ImageDraw.Draw(im);d.rectangle((0,0,12,800),fill=BLUE)
-    t(d,55,34,'FINANCIAL CRIME ANALYTICS / URUGUAY',19,BLUE,True);t(d,55,77,title,43,WHITE,True);t(d,55,137,sub,24,MUTED)
+    t(d,55,34,'URUGUAY EN DATOS  /  COMPRAS PÚBLICAS',19,BLUE,True);t(d,55,77,title,43,WHITE,True);t(d,55,137,sub,24,MUTED)
     return im,d
 def bars(d,rows,total):
     d.rounded_rectangle((55,200,1345,650),radius=22,fill=PANEL)
